@@ -1,0 +1,64 @@
+{
+  "name": "Sunil K",
+  "title": "Fresh Graduate | AI & Data Science Enthusiast",
+  "email": "sunihsbl@gmail.com",
+  "phone": "+91-9019434239",
+  "location": "India",
+  "links": {
+    "github": "https://github.com/sunil762",
+    "linkedin": "https://linkedin.com/in/sunil-k-531078281",
+    "website": ""
+  },
+  "image": "assets/profile.jpg",
+  "summary": "Recent Computer Science Engineering graduate seeking entry-level opportunities in Artificial Intelligence and Data Science. Eager to apply academic knowledge, internship experience, and passion for machine learning to contribute to innovative projects and grow in the field.",
+  "skills": {
+    "languages": ["Python", "SQL", "HTML", "CSS", "JavaScript"],
+    "frameworks": ["FastAPI", "React (Vite)", "NumPy", "Pandas", "OpenCV", "Matplotlib", "Scikit-learn"],
+    "ai_ml": ["Artificial Intelligence", "Deep Learning", "Neural Networks", "Computer Vision", "Statistical Modeling"],
+    "workflow_tools": ["Data Processing", "Data Cleaning", "Data Visualization", "Analysis", "Statistics", "Git", "GitHub", "WordPress", "Responsive Web Design", "API Integration", "Debugging"]
+  },
+  "experience": [
+    {
+      "role": "AI and Data Science Intern",
+      "company": "Abhiyantrix, Davangere",
+      "dates": "Feb 2025 – Present",
+      "description": "Applied machine learning techniques to real-world datasets and performed exploratory data analysis to identify patterns and generate insights. Collaborated with team members to design and implement AI-based solutions, gaining valuable experience in team-driven problem solving. Additionally, worked on model deployment and version control, enhancing practical understanding of end-to-end AI workflows."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Flood Detection using Machine Learning",
+      "stack": ["Python", "Random Forest", "KNN", "SVM", "Logistic Regression", "Pandas"],
+      "description": "Developed a comprehensive flood prediction system using multiple machine learning algorithms to analyze weather patterns and environmental data. Implemented five different classification models including Random Forest, K-Nearest Neighbors (KNN), Support Vector Machine (SVM), and Logistic Regression to predict flood occurrences. Achieved consistent 70% accuracy across all algorithms through extensive data preprocessing, feature engineering, and hyperparameter tuning. The system processes historical weather data including rainfall, temperature, humidity, and soil moisture levels to generate reliable flood predictions.",
+      "links": {}
+    },
+    {
+      "name": "Inventory Management System",
+      "stack": ["FastAPI", "HTML", "CSS", "MySQL"],
+      "description": "Developed a full‑stack inventory management web application with comprehensive CRUD operations and an intuitive dashboard interface. Built using FastAPI for the backend API, MySQL for data persistence, and responsive HTML/CSS for the frontend. Implemented secure admin authentication, real-time inventory tracking, automated low-stock alerts, and comprehensive reporting features. The system includes advanced search and filtering capabilities, bulk operations, and data export functionality for efficient inventory management.",
+      "links": {}
+    }
+  ],
+  "education": [
+    { "program": "Bachelor of Engineering, Computer Science Engineering", "institution": "Government Engineering College, Huvinahadagali", "detail": "CGPA: 7.2 • Year: 2025" },
+    { "program": "Diploma", "institution": "Government Polytechnic, Soraba", "detail": "Percentage: 70.0% • Year: 2021" },
+    { "program": "SSLC", "institution": "SSHS, Hosabale", "detail": "Percentage: 76.0% • Year: 2018" }
+  ],
+  "certifications": [
+    {
+      "name": "AI and Data Science Internship Certification",
+      "organization": "Abhiyantrix, Davangere",
+      "description": "Comprehensive 3-month intensive program covering machine learning algorithms, data preprocessing, model evaluation, and real-world project implementation. Gained hands-on experience with Python libraries including Pandas, NumPy, Scikit-learn, and OpenCV for computer vision applications."
+    },
+    {
+      "name": "Python Programming Certification",
+      "organization": "Beginner to Intermediate Level",
+      "description": "Mastered Python fundamentals including data structures, object-oriented programming, file handling, and advanced concepts. Applied Python for data analysis, web development, and machine learning projects."
+    },
+    {
+      "name": "CAD and 3D Design Certifications",
+      "organization": "New Vision CAD Center, Shivamogga",
+      "description": "Professional certifications in AutoCAD, Revit Architecture, 3ds Max, and V-Ray rendering. Developed expertise in architectural design, 3D modeling, and photorealistic visualization techniques."
+    }
+  ]
+}
