@@ -6,7 +6,7 @@ This is a static, independent client review prototype. No Python, Node, build pr
 - Responsive editorial design in forest green, cream and warm peach.
 - Official academy logo and founder photo URLs, used unchanged from the reference site.
 - Course filters, expandable curriculum, interactive knowledge check, accessible mobile navigation, FAQ and WhatsApp links.
-- Official sign-in, course access, pricing and policies are outbound links. The prototype does not collect credentials, payments or student information.
+- New independent learning studio (portal.html): demo sign-in, course catalog, lesson notes and quizzes, local progress, simulated enrollment, transaction history, sample certificates, admin preview, contact and preview policies. No real credentials or payments.
 - Staging noindex metadata, educational risk disclaimer and clear prototype labeling.
 
 ## Sources
@@ -20,4 +20,4 @@ This is a static, independent client review prototype. No Python, Node, build pr
 This directory is added to the existing public portfolio repository (main branch). Its Pages configuration is expected to use main/root, as documented in the portfolio deployment guide. Expected URL: https://sunil762.github.io/portfolio/finrise-academy/
 If Pages is not serving the main/root branch, check the portfolio Settings > Pages. Do not change the client's official domain.
 
-This is a frontend redesign only; it is not an independent LMS or a replacement for the original production backend. 
+This is a standalone static interactive prototype, not a production LMS. State is local to one browser. Real authentication, video storage and payments require a server and authorized client assets. The old website is used only as a source of information and image URLs; all internal navigation stays here. 
