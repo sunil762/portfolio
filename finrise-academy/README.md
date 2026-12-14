@@ -21,3 +21,6 @@ This directory is added to the existing public portfolio repository (main branch
 If Pages is not serving the main/root branch, check the portfolio Settings > Pages. Do not change the client's official domain.
 
 This is a standalone static interactive prototype, not a production LMS. State is local to one browser. Real authentication, video storage and payments require a server and authorized client assets. The old website is used only as a source of information and image URLs; all internal navigation stays here. 
+
+## Public site comparison update
+Reference pages: https://finrise-academy.com/signin, /pricing, /cart, /checkout, /privacy-policy, /refund-policy. Added six-digit sample OTP (no real mobile number or SMS), academy-reported Silver ₹6,999 and Gold ₹14,999 plans, single-plan cart, login-gated simulated enrollment, plan-linked demo access, and summaries of published terms/refunds. No real payments, identity verification, official recordings, VIP access or simulator are supplied. The source checkout includes unrelated template product content; intentionally excluded. Prices and policy summaries require client approval before production.
